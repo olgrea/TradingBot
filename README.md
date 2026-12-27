@@ -2,7 +2,7 @@
 
 My attempt at making a high-frequency trading bot. Pre-AI era. Very much incomplete and not runnable. It uses the [Trader Workstation C# API](https://interactivebrokers.github.io/tws-api/index.html) made by [Interactive Brokers](https://www.interactivebrokers.ca/en/home.php). 
 
-To be able to compile and run the code of this repository, you need to :
+Requirements :
 
 - have an Interactive Broker account
 - have a valid market data subscription (paid)
